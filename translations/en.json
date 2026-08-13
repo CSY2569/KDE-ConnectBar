@@ -8,6 +8,18 @@
       "label": "Show Charging Fill",
       "description": "Highlight the bar widget when the device is charging."
     },
+    "battery_display": {
+      "label": "Battery Display",
+      "description": "Choose whether the bar widget shows the battery icon, percentage, both, or neither.",
+      "icon_and_percent": "Icon and percentage",
+      "percent": "Percentage only",
+      "icon": "Icon only",
+      "hidden": "Hidden"
+    },
+    "show_device_name": {
+      "label": "Show Device Name",
+      "description": "Show the selected device's name or alias in the bar widget."
+    },
     "custom_image": {
       "label": "Device Image",
       "description": "Set a custom image for the selected device. Leave empty for default icon."
