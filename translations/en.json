@@ -20,13 +20,9 @@
       "label": "Show Device Name",
       "description": "Show the selected device's name or alias in the bar widget."
     },
-    "custom_image": {
-      "label": "Device Image",
-      "description": "Set a custom image for the selected device. Leave empty for default icon."
-    },
-    "device_alias": {
-      "label": "Device Alias",
-      "description": "Custom display name for the selected device."
+    "migrated": {
+      "label": "Device image and name",
+      "description": "Edit these directly in the panel: click the device's avatar to change its image, click its name to rename it. Per-device and saved automatically."
     },
     "language": {
       "label": "Language",
@@ -47,11 +43,9 @@
     }
   },
   "status": {
-    "unavailable": "Unavailable",
     "no_devices": "No devices",
     "offline": "Offline",
     "connected": "Connected",
-    "not_paired": "Not paired",
     "no_backend": "KDE Connect not running"
   },
   "action": {
@@ -60,54 +54,40 @@
     "clipboard": "Clipboard",
     "share": "Share",
     "browse": "Browse",
-    "sms": "SMS",
     "pair": "Pair",
-    "accept": "Accept",
-    "reject": "Reject",
     "unpair": "Unpair",
-    "refresh": "Refresh",
-    "switch": "Switch device"
+    "refresh": "Refresh"
   },
   "notify": {
-    "ringing": "Ringing {name}...",
-    "ping_sent": "Ping sent to {name}",
-    "clipboard_sent": "Clipboard sent",
-    "pairing_sent": "Pairing request sent",
-    "paired": "Device paired",
-    "unpaired": "Device unpaired",
     "opening_browser": "Opening file browser...",
-    "sms_sent": "SMS sent"
+    "sms_sent": "SMS sent",
+    "file_shared": "Sending file to device..."
   },
   "error": {
-    "ring_failed": "Failed to ring device",
-    "ping_failed": "Failed to send ping",
-    "clipboard_failed": "Failed to send clipboard",
     "share_failed": "Failed to share",
     "browse_failed": "Failed to browse device",
-    "pairing_failed": "Pairing failed",
-    "accept_failed": "Failed to accept pairing",
-    "reject_failed": "Failed to reject pairing",
-    "unpair_failed": "Unpair failed",
-    "no_backend": "No backend",
-    "cli_failed": "Command failed"
+    "cli_failed": "Command failed",
+    "pick_failed": "Failed to open file picker",
+    "pick_in_progress": "A file picker is already open"
   },
   "panel": {
-    "title": "Phone Connect",
     "empty": "No devices found. Pair a device in KDE Connect.",
-    "devices_connected": "{connected} connected • {paired} paired",
+    "devices_connected": "{connected} connected",
     "now_playing": "Now Playing",
     "no_media": "No media playing",
-    "image_path": "Custom Image",
     "sms": "Send SMS",
     "sms_dest": "Phone number",
     "sms_msg": "Message",
     "sms_send": "Send",
-    "battery": "Battery",
-    "network": "Network",
-    "pairing": "Pairing",
-    "type": "Type",
-    "paired": "Paired",
-    "unpaired": "Unpaired",
-    "unknown": "unknown"
+    "close": "Close"
+  },
+  "media": {
+    "play": "Play",
+    "pause": "Pause",
+    "previous": "Previous",
+    "next": "Next",
+    "stop": "Stop",
+    "mute": "Mute",
+    "unmute": "Unmute"
   }
 }
