@@ -1,9 +1,11 @@
 # Noctalia v5 plugin manifest for Phone Connect (KDE Connect backend only)
 # Plugin system is beta; APIs may change before v5 stable.
 #
-# plugin_api = 16: targets the last released level of v5.0.0. We avoid 17/18
-# (Unreleased) so the plugin loads on stable v5.0.0. None of our code relies on
-# 17+ features: onExit is unused, onConfigChanged is a baseline service hook.
+# BETA BRANCH: plugin_api = 23, targets the last released level (v5.0.0-beta.8).
+# Bumped from 16 (stable v5.0.0) to unlock 17-23: onExit, panel frame ticks,
+# sound, timezone formatTime, ui.markdown, require(), readFileAsync. We still
+# avoid 24+ which are Unreleased so the plugin keeps loading on current builds.
+# The stable build of this plugin lives on the main branch (plugin_api = 16).
 #
 # Status: KDE Connect only. Valent backend is intentionally out of scope for
 # now, but the service entry (service.luau) is written as a swappable backend
@@ -12,8 +14,8 @@
 
 id = "icefish/phone-connect"
 name = "Phone Connect"
-version = "0.1.2"
-plugin_api = 16
+version = "0.2.0"
+plugin_api = 23
 author = "icefish"
 license = "MIT"
 deprecated = false
